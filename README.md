@@ -5,7 +5,7 @@
 | Nama Lengkap | Zahra Aulia Putri |
 | NIM | 20240801193 |
 | Kategori NIM | Ganjil (193) |
-| Kelas | KH001 |
+| Kelas | KH002 |
 | Paket Soal | Paket 4 (Set B) - Reservasi Ruang Diskusi Kampus (Study Room Booking) |
 
 ## Penerapan Aturan NIM Ganjil
